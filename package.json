@@ -23,7 +23,7 @@
     "@cloudflare/next-on-pages": "^1.0.0",
     "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4.1.7",
-    "@types/node": "20.17.50",
+    "@types/node": "26.6.12",
     "@types/react": "19.1.4",
     "@types/react-dom": "^19",
     "@typescript-eslint/eslint-plugin": "^8.32.1",
