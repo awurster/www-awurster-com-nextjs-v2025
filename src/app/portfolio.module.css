@@ -32,7 +32,7 @@
 .window h1 { font-size: clamp(17px, 2vw, 21px); font-weight: 750; line-height: 1.2; letter-spacing: -.055em; }
 .project { display: block; }
 .scene { overflow: hidden; background: #f7e9cd; }
-.art { width: 100%; height: auto; display: block; }
+.art { width: 100%; aspect-ratio: 960 / 420; background: url('/hills.svg') center / cover no-repeat; }
 .row { border-top: 3px solid; gap: clamp(10px,2vw,22px); padding: 16px clamp(14px,3vw,34px); }
 .row strong { font: bold clamp(26px,3vw,38px)/1 Arial,sans-serif; letter-spacing: -.05em; }
 .row span { font-size: 15px; letter-spacing: -.04em; }
@@ -71,12 +71,3 @@
   .row { padding: 6px 12px; }
   .desktop nav a { height: 42px; width: 46px; }
 }
-@media (prefers-reduced-motion: no-preference) {
-  .eyes { transform-origin: 469px 159px; animation: blink 5s infinite; }
-  .note { animation: float 3s ease-in-out infinite alternate; }
-  .note:last-child { animation-delay: -2s; }
-  .machine { transform-origin: 480px 340px; transition: transform .3s ease; }
-  .project:hover .machine { transform: rotate(-3deg); }
-}
-@keyframes blink { 0%, 93%, 98%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.05); } }
-@keyframes float { to { translate: 0 -12px; } }
