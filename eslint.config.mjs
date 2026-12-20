@@ -38,7 +38,7 @@ const eslintConfig = [
     },
     rules: {
       // Stricter rules for Cloudflare Pages compatibility
-      'no-unused-vars': 'error',
+      'no-unused-vars': 'off', // TypeScript-aware rule below handles type signatures.
       '@typescript-eslint/no-unused-vars': ['error'],
       'prefer-const': 'error',
       '@typescript-eslint/no-explicit-any': 'error',

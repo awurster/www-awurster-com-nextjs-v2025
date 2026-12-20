@@ -1,0 +1,33 @@
+.page { min-height: 100vh; background: #faf8f3; color: #172635; font-family: system-ui, sans-serif; line-height: 1.65; }
+.wrap { max-width: 62rem; margin-inline: auto; padding-inline: clamp(1.25rem, 5vw, 4rem); }
+.top, .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 1.5rem; padding-block: 1.25rem; font-size: .9rem; }
+.top { border-bottom: 1px solid #dcd7ce; }
+.top nav, .links, .roleTitle { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; }
+.page a { color: #8d3f26; text-decoration: underline; text-underline-offset: .25em; }
+.page a:focus-visible { outline: 2px solid #8d3f26; outline-offset: 3px; }
+.hero { padding-block: clamp(3rem, 8vw, 6rem); }
+.eyebrow { color: #8d3f26; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; }
+.hero h1 { margin-block: .35rem .7rem; font: 700 clamp(2.5rem, 8vw, 5.2rem)/1.07 Georgia, serif; letter-spacing: -.05em; }
+.intro { max-width: 38rem; font-size: clamp(1.08rem, 2.6vw, 1.45rem); }
+.links { margin-top: 1.3rem; }
+.section { border-top: 1px solid #dcd7ce; padding-block: 2rem; }
+.section h2 { font: 700 clamp(1.75rem, 4vw, 2.5rem)/1.2 Georgia, serif; margin-bottom: 1rem; }
+.roles { list-style: none; margin: 0; padding: 0; }
+.roles li { padding-block: 1rem; }
+.roles li + li { border-top: 1px solid #e6e2d9; }
+.roleTitle { justify-content: space-between; align-items: baseline; }
+.roleTitle h3 { font-weight: 700; font-size: 1.15rem; }
+.roleTitle span, .job { color: #465563; font-size: .9rem; }
+.job { margin-bottom: .35rem; }
+.footer { border-top: 1px solid #dcd7ce; }
+.requestForm { max-width: 39rem; margin-top: 1rem; }
+.requestForm[hidden] { display: none; }
+.requestFields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .75rem; }
+.requestForm label { display: block; font-size: .9rem; font-weight: 650; margin-bottom: .75rem; }
+.requestForm label span { font-weight: 400; color: #465563; }
+.requestForm input, .requestForm textarea { display: block; box-sizing: border-box; width: 100%; margin-top: .2rem; padding: .55rem .65rem; border: 1px solid #98948c; border-radius: .35rem; background: #fffdf9; font-size: 1rem; }
+.requestForm :focus-visible { outline: 2px solid #8d3f26; outline-offset: 3px; }
+.requestForm .honeypot { display: none; }
+.requestForm button { background: #8d3f26; color: #fff; padding: .55rem .9rem; border-radius: .35rem; font-weight: 650; cursor: pointer; }
+.requestForm button:disabled { background: #6a6260; cursor: default; }
+.requestStatus { margin-top: .75rem; }

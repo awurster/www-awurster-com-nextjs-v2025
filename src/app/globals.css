@@ -33,3 +33,13 @@ body {
   background: #23232a;
   border-radius: 4px;
 }
+/* Keep the original instrument and its popovers within narrow phone screens. */
+@media (max-width: 364px) {
+  .tocar-stage > main {
+    zoom: 0.86;
+    min-height: calc(100dvh / 0.86);
+  }
+  .tocar-stage > main > section {
+    height: calc(80dvh / 0.86);
+  }
+}
