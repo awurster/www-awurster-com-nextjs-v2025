@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Andrew Wurster | Cybersecurity & IT",
-  description: "Cybersecurity and IT executive, speaker and community organizer based in Barcelona.",
+  title: "awurster.com — Portfolio",
+  description: "Interactive projects and experiments in sound and form.",
 };
 
 export default function RootLayout({

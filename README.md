@@ -51,13 +51,3 @@ Drum Sequencer:
 I really enjoyed making this project. Both for myself, but also with the thought that others could enjoy this as well. I hope it gives inspiration to others.
 
 -- Andrew
-## Résumé request form
-
-The public site does not host a résumé PDF. The form sends a plain-text email to one fixed recipient; it never auto-replies or sends attachments. Both successful Turnstile verification and email-provider acceptance are required before the UI confirms submission.
-
-Cloudflare Pages project setup (configure Preview separately if used):
-1. Create a Turnstile widget for the canonical live hostname. Set `NEXT_PUBLIC_TURNSTILE_SITE_KEY` in the Pages build environment and `TURNSTILE_SECRET_KEY` as a secret. The preview must use its own allowed hostname or an approved test widget.
-2. Verify contact@awurster.com as a Cloudflare destination. Set EMAIL_ACCOUNT_ID and RESUME_FROM_EMAIL for an active Cloudflare sending domain. Store an account-scoped email sending token as the Pages secret EMAIL_API_TOKEN. Never expose the token to the browser. Confirm inbox receipt separately because queued messages can fail later.
-3. Set `RESUME_FORM_ORIGIN` to the actual HTTPS origin with no trailing slash (for example `https://awurster.com`). If both www and apex serve production, use the existing canonical redirect or configure it before launch; the endpoint intentionally rejects other origins.
-4. In the zone’s WAF, rate-limit POST requests to `/api/resume-request` by source IP, e.g. block after 5 requests per minute where the plan permits. Turnstile is mandatory and validated once per submission server-side independently of that rule.
-5. Run `node --test tests/resume-request.test.mjs`, `npm run build` and the existing `npm run pages:build` integration. On the preview verify the instrument and form visually and confirm the form endpoint is routed through the generated Cloudflare worker. Test actual inbox delivery only with approval; the unit tests use mocks and send no email.
