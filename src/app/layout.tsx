@@ -2,7 +2,6 @@ import React from "react";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import ArtDecoBackground from './components/ArtDecoBackground';
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,25 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "home | awurster.com",
-  description: "landing page of a creative space",
+  title: "awurster.com — Portfolio",
+  description: "Interactive projects and experiments in sound and form.",
 };
-
-function ColoredPanel() {
-  return (
-    <div
-      aria-hidden="true"
-      style={{
-        position: "fixed",
-        inset: 0,
-        zIndex: -1,
-        width: "100vw",
-        height: "100vh",
-        background: "linear-gradient(135deg,rgb(22, 22, 23) 0%, #35353f 100%)",
-      }}
-    />
-  );
-}
 
 export default function RootLayout({
   children,
@@ -46,9 +29,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
         style={{ position: "relative", minHeight: "100vh" }}
       >
-        <ColoredPanel />
-        <ArtDecoBackground />
-        <div style={{ position: "relative", zIndex: 1 }}>{children}</div>
+        {children}
       </body>
     </html>
   );
