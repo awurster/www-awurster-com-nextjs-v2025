@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "home | awurster.com",
-  description: "landing page of a creative space",
+  title: "Tocar — awurster.com",
+  description: "Interactive instrument and drum sequencer",
 };
 
 function ColoredPanel() {

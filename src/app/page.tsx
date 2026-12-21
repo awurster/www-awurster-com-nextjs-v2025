@@ -9,8 +9,8 @@ import { playToneHold, stopToneHold, playHarmonium, generateRandomJazzChord, pla
 
 const about = [
   {
-    profession: "Security Leader",
-    passions: "Builder | Creator | Traveler"
+    profession: "Tocar",
+    passions: "Play the blocks or hold keys 1–5"
   }
 ];
 
@@ -193,7 +193,7 @@ function HeroBlocks({ onClick, isActive, soundIsPlaying, harmoniumActive }: { on
       aria-pressed={isActive}
       onKeyDown={onClick ? (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onClick(); } } : undefined}
       style={onClick ? { outline: 'none' } : {}}
-      title={onClick ? 'Show About' : undefined}
+      title={onClick ? 'Play harmonium' : undefined}
     >
       {/* Jenga block grid */}
       <div className="grid grid-cols-8 grid-rows-3 gap-1">
@@ -425,7 +425,7 @@ export default function Home() {
               <section className="flex flex-col items-center gap-2 bg-[#18181b]/80 rounded-[2px] shadow-2xl shadow-[#23232a]/40 border border-[#23232a] p-6 backdrop-blur-md">
                 <h2 className="text-lg font-semibold text-foreground">Email</h2>
                 <span className="select-all text-gray-400 text-sm">
-                  <span>{"www"}</span>
+                  <span>{"contact"}</span>
                   <span className="hidden">[at]</span>
                   <span className="mx-1">@</span>
                   <span>{"awurster"}</span>

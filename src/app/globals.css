@@ -33,3 +33,13 @@ body {
   background: #23232a;
   border-radius: 4px;
 }
+/* Fit the sequencer and popovers on narrow phones. */
+@media (max-width: 364px) {
+  main {
+    zoom: 0.86;
+    min-height: calc(100dvh / 0.86);
+  }
+  main > section {
+    height: calc(80dvh / 0.86);
+  }
+}
