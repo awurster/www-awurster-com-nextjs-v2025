@@ -14,7 +14,6 @@ jobs:
           persist-credentials: false
       - run: npm ci --ignore-scripts --no-audit
       - run: npm audit --audit-level=high
-        continue-on-error: true
       - run: npm test --if-present
       - run: npm run pages:build
         env:
